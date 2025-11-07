@@ -1,0 +1,215 @@
+.containeradd {
+    width: 100%;
+!important;
+
+}
+
+.cabecalho {
+    background-color: #456784;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-sizing: border-box;
+}
+
+.logoTopo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.logoTopo img {
+    padding-left: 20px;
+    width: 130px;
+    height: auto;
+}
+
+.icone {
+    color: #ffffff;
+    gap: 20px;
+}
+
+.menus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.menus li {
+    list-style: none;
+    font-size: 20px;
+}
+
+.menuItens {
+    color: aliceblue;
+    text-decoration: none !important;
+    font-family: "Franklin Gothic Medium";
+}
+
+
+
+footer.rodape {
+    background: #f8c6d1; /* rosa claro */
+    color: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+.coluna {
+    text-align: center;
+    max-width: 300px;
+}
+
+.logo {
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.descricao {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.coluna h3 {
+    font-family: "Franklin Gothic Medium";
+}
+
+.qrcode {
+    width: 150px;
+    margin: 10px 0;
+}
+
+.pix {
+    background: #ff6fa3;
+    padding: 8px;
+    border-radius: 5px;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-pix {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #ff6fa3;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-pix:hover {
+    background: #e85a8f;
+    color: #fff;
+}
+
+
+.fotoCamp{
+    margin-top: 90px;
+    width: 100%;
+}
+
+.textoInfo2{
+    font-family: "Franklin Gothic ";
+    margin: 0 auto;
+    margin-top: 30px;
+    padding: 20px;
+    font-size: 28px;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+}
+
+
+.textoInfo3{
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    font-weight: bold;
+    font-size: 28px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Franklin Gothic Medium";
+}
+
+.btnCampanha{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btnCampanha a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.BotaoCampanha{
+    border-radius: 30px;
+    width: 270px;
+    height: 50px;
+    background: rgba(255, 112, 166, 0.84);
+    border: none;
+    font-size: 20px;
+    font-family: "Franklin Gothic";
+}
+
+/*RESPONSIVO*/
+
+@media (max-width: 768px){
+    .containeradd {
+        width: 100%;
+
+    }
+
+    .cabecalho{
+        flex-direction: column;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+    .menus{
+        gap: 12px;
+    }
+
+    .cabecalho li{
+        font-size: 15px;
+    }
+
+    .banner{
+        width: 100%;
+    }
+
+    .btnCampanha button{
+        font-size: 15px;
+        width: 165px;
+        height: 40px;
+    }
+
+    .textoDescricao span{
+        font-size: 15px;
+    }
+
+    .rodape{
+        flex-direction: column;
+    }
+
+    .coluna{
+        margin-top: 60px;
+
+    }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Patinhas Seguras</title>
+    <!--    icones-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--    css-->
+    <link rel="stylesheet" href="{{ url_for ('static', filename="css/detalhesAdocao.css") }}">
+    <!--    BootStrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+</head>
+<body class="containeradd">
+
+<header class="cabecalho container-fluid  d-flex align-items-center justify-content-between text-white ">
+
+    <div class="logoTopo">
+        <a href="/"><img src="{{ url_for ('static', filename="img/LogoTopo.png")}}" alt="Logo Topo"></a>
+    </div>
+
+    <nav class="menuTopo">
+        <ul class="menus">
+            <li><a href="/" class="menuItens">Home</a></li>
+            <li><a href="/campanhas" class="menuItens">Campanhas</a></li>
+            <li><a href="/adocao" class="menuItens">Adoções</a></li>
+            <li><a href="/doacao" class="menuItens">Doações</a></li>
+            <li><a href="/noticias" class="menuItens">Noticias</a></li>
+        </ul>
+    </nav>
+
+    <div class="d-flex align-items-center justify-content-between gap-4">
+        <a href="/usuarios"><i class="icone bi bi-person fs-3"></a></i>
+        <a href="/contato"><i class="icone bi bi-wechat  fs-3"></a></i>
+    </div>
+</header>
+
+<section class="detalhes">
+    <div class="detalhesContainer">
+        <div class="detalhesImagem">
+            <img src="{{url_for ('static', filename="img/pacoca.jpg")}}" alt="Paçoca">
+        </div>
+
+        <div class="detalhesTexto">
+            <h2> Para Adoção: Paçoca </h2>
+            <h3>
+                Esse é o Paçoca, um menino muito especial de 1 ano e meio, cheio de energia e amor para dar!  Ele já
+                está vacinado e castrado, pronto para encontrar uma família que lhe dê o carinho que merece.
+                Paçoca adora brincar, receber atenção e é super companheiro. Foi resgatado após ter sido abandonado e
+                agora busca um novo lar onde possa ser amado de verdade.
+            </h3>
+
+            <h4>
+                📍 Localização: Campinas - SP
+            </h4>
+            <h4>
+                ♂️ Macho
+            </h4>
+            <h4>
+                🎂 1 ano e meio
+            </h4>
+            <h4>
+                💉 Vacinado e castrado
+            </h4>
+
+            <div class="detalhesBtn">
+                <li class="linkAdocao"><strong>Clique para adotar:</strong> <a href="https://wa.me/5518991907951" target="_blank">Entre
+                    em contato</a>
+                </li>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+
+<footer class="rodape">
+    <div class="coluna">
+        <img src="{{url_for ('static', filename="img/LogoTopo.png")}}" alt="Patinhas Seguras" class="logo">
+        <p class="descricao">
+            Cuidamos, resgatamos e protegemos animais em situação de risco, <br>
+            buscando lares cheios de amor e respeito.
+        </p>
+    </div>
+
+    <div class="coluna">
+        <h3>Faça uma doação</h3>
+        <img src="{{url_for ('static', filename="img/QrCodeFalso.png")}}" alt="QR Code Pix" class="qrcode">
+        <p class="pix">000.000.000-00</p>
+        <button class="btn-pix">Copie a chave PIX</button>
+    </div>
+
+    <div class="coluna">
+        <h3>Nosso contato</h3>
+        <p>Telefone: (11) 91234-5678</p>
+        <p>E-mail: contato@patinhasseguras.com.br</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+.containeradd {
+    width: 100%;
+!important;
+
+}
+
+.cabecalho {
+    background-color: #456784;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-sizing: border-box;
+}
+
+.logoTopo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.logoTopo img {
+    padding-left: 20px;
+    width: 130px;
+    height: auto;
+}
+
+.icone {
+    color: #ffffff;
+    gap: 20px;
+}
+
+.menus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.menus li {
+    list-style: none;
+    font-size: 20px;
+}
+
+.menuItens {
+    color: aliceblue;
+    text-decoration: none !important;
+    font-family: "Franklin Gothic Medium";
+}
+
+
+
+footer.rodape {
+    background: #f8c6d1; /* rosa claro */
+    color: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+.coluna {
+    text-align: center;
+    max-width: 300px;
+}
+
+.logo {
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.descricao {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.coluna h3 {
+    font-family: "Franklin Gothic Medium";
+}
+
+.qrcode {
+    width: 150px;
+    margin: 10px 0;
+}
+
+.pix {
+    background: #ff6fa3;
+    padding: 8px;
+    border-radius: 5px;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-pix {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #ff6fa3;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-pix:hover {
+    background: #e85a8f;
+    color: #fff;
+}
+
+.tituloNoticia{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Franklin Gothic Medium";
+    color: #3a7d8c;
+    margin-top: 40px;
+    font-size: 35px;
+}
+
+.noticia1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.noticia2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.infoNoticia{
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Bodoni MT ";
+    color: #605a5a;
+    text-align: justify;
+    margin-right: 75px;
+
+}
+
+.imagemNoticia{
+    margin-left: 150px;
+    margin-right: 75px;
+    width: 550px;
+    height: 450px;
+    border-radius: 20%;
+}
+
+@media (max-width: 768px){
+    .containeradd {
+        width: 100%;
+
+    }
+
+    .cabecalho{
+        flex-direction: column;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+    .menus{
+        gap: 12px;
+    }
+
+    .cabecalho li{
+        font-size: 15px;
+    }
+
+    .banner{
+        width: 100%;
+    }
+
+    .noticia1{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .noticia1 img{
+        margin-left: 0;
+        margin-right: 0;
+        width: 270px;
+        height: 200px;
+
+    }
+
+    .noticia1 h4{
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+        font-size: 15px;
+        padding-left: 50px;
+
+    }
+
+    .noticia2{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .noticia2 img{
+        margin-left: 0;
+        margin-right: 0;
+        width: 280px;
+        height: 300px;
+    }
+
+    .noticia2 h4{
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+        font-size: 15px;
+        padding-left: 50px;
+    }
+
+    .tituloNoticia{
+        font-size: 20px;
+        padding: 20px 20px;
+    }
+
+    .rodape{
+        flex-direction: column;
+    }
+
+    .coluna{
+        margin-top: 60px;
+
+    }
+}

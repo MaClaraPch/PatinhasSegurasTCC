@@ -1,0 +1,366 @@
+.containeradd {
+    width: 100%; !important;
+
+}
+
+.cabecalho {
+    background-color: #456784;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-sizing: border-box;
+}
+
+.logoTopo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.logoTopo img {
+    padding-left: 20px;
+    width: 130px;
+    height: auto;
+}
+
+.icone {
+    color: #ffffff;
+    gap: 20px;
+}
+
+.menus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.menus li {
+    list-style: none;
+    font-size: 20px;
+}
+
+.menuItens {
+    color: aliceblue;
+    text-decoration: none !important;
+    font-family: "Franklin Gothic Medium";
+}
+
+.carousel {
+    margin-top: 40px;
+}
+
+.nossaHistoria {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.fotoHistoria img {
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.42);
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-right: 75px;
+}
+
+.textoHistoria h2 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: "Franklin Gothic Medium";
+    color: #456784;
+}
+
+.textoHistoria {
+    margin-right: 50px;
+}
+
+.textoHistoria p {
+    font-size: 20px;
+    font-family: "Franklin Gothic Medium";
+}
+
+.infoFotos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.infoFotos img {
+    width: 100%;
+    height: 430px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.42);
+    border-radius: 10px;
+}
+
+.fotoDoacao {
+    background-image: url("../img/fotoDoacao.webp");
+    width: 500px;
+    height: 430px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.42);
+    border-radius: 10px;
+}
+
+.fotoDoacao h3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40%;
+    font-size: 35px;
+    color: white;
+    font-family: "Franklin Gothic Medium";
+}
+
+.saibaMais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fotoDoacao button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #FF70A6;
+    margin-left: 38%;
+    color: white;
+    font-family: "Franklin Gothic Medium";
+    border-style: none;
+}
+
+.fotoAdotar {
+    background-image: url("../img/fotoAdotar.webp");
+    width: 500px;
+    height: 430px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.42);
+    border-radius: 10px;
+}
+
+
+.fotoAdotar h3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40%;
+    color: white;
+    font-size: 35px;
+    font-family: "Franklin Gothic Medium";
+}
+
+.saibaMais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.saibaMais a{
+    text-decoration: none;
+    color: white;
+}
+
+.fotoAdotar button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #FF70A6;
+    margin-left: 38%;
+    color: white;
+    font-family: "Franklin Gothic Medium";
+    border-style: none;
+
+}
+
+.casosGeral {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.casosGeral h3 {
+    font-size: 40px;
+    font-family: "Franklin Gothic Medium";
+    color: #456784;
+}
+
+.imgInfo {
+    width: 100%;
+    background-color: rgba(252, 247, 229, 0.73);
+    align-items: center;
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+}
+
+footer.rodape {
+    background: #f8c6d1; /* rosa claro */
+    color: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+.coluna {
+    text-align: center;
+    max-width: 300px;
+}
+
+.logo {
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.descricao {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.coluna h3 {
+    font-family: "Franklin Gothic Medium";
+}
+
+.qrcode {
+    width: 150px;
+    margin: 10px 0;
+}
+
+.pix {
+    background: #ff6fa3;
+    padding: 8px;
+    border-radius: 5px;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-pix {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #ff6fa3;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-pix:hover {
+    background: #e85a8f;
+    color: #fff;
+}
+
+.img
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ONG {
+    width: 70%;
+}
+
+/*RESPONSIVO*/
+
+@media (max-width: 768px){
+    body{
+        margin: 0;
+        padding: 0;
+    }
+
+    /*.containeradd {*/
+    /*    max-width: 150%;*/
+
+    /*}*/
+
+    .cabecalho{
+        flex-direction: column;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+    .menus{
+        gap: 12px;
+    }
+
+    .cabecalho li{
+        font-size: 15px;
+    }
+
+    .banner{
+        width: 100%;
+    }
+
+    .nossaHistoria{
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .textoHistoria {
+        text-align: justify;
+        margin-top: 60px;
+        padding-left: 60px;
+
+    }
+
+    .fotoHistoria img{
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        height: 200px;
+    }
+
+    .fotoHistoria {
+        padding-right: 75px;
+    }
+
+    .infoFotos{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .fotoDoacao{
+        width: 300px;
+        height: 300px;
+    }
+
+    .fotoAdotar{
+        margin-top: 60px;
+        width: 300px;
+        height: 300px;
+    }
+
+    .rodape{
+        flex-direction: column;
+    }
+
+    .coluna{
+        margin-top: 60px;
+
+    }
+
+    .imgInfo{
+        width: 100%;
+    }
+
+    .imgONG{
+        width: 100%;
+    }
+}
